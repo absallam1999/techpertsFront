@@ -1,0 +1,17 @@
+<svg width="64" height="64" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+
+<defs>
+  <linearGradient id="grad-accessories" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#00A8FF"/>
+    <stop offset="100%" stop-color="#6C5CE7"/>
+  </linearGradient>
+</defs>
+
+
+<g stroke="url(#grad-accessories)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M11 33l8-8 4 4-8 8a3 3 0 11-4-4z"/>
+  <path d="M27 13a6 6 0 108 8l4 4"/>
+  <circle cx="31" cy="19" r="3"/>
+</g>
+
+  </svg>
